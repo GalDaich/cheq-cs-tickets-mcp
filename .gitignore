@@ -24,3 +24,6 @@ REPO_MAP.md
 
 # PDF render intermediates used during visual verification.
 tmp/
+
+# Submission PDF is generated locally and attached to the submission email.
+docs/design.pdf
