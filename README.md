@@ -16,6 +16,21 @@ Local setup instructions for the customer-support ticket MCP server.
 `mcp`, `openai`, `pyarrow`, and `pydantic`. It also installs the development
 packages `pytest` and `mcp[cli]`.
 
+## Dataset and license
+
+This project uses the synthetic
+[Customer Support Tickets](https://huggingface.co/datasets/Tobi-Bueck/customer-support-tickets)
+dataset by Tobi Bueck. Ingestion is pinned to the `train` split at revision
+`ddf1c81a5475992c4fa6752bf1e8b4e31f07bbeb`, which contains 61,765 tickets.
+
+The dataset is licensed under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Its use is
+limited to non-commercial purposes and requires attribution. This dataset
+license is separate from the repository's MIT code license. The repository does
+not redistribute the source dataset or generated SQLite, LanceDB, or embedding
+artifacts; the documented ingestion command builds them locally from the pinned
+source.
+
 ## 1. Install
 
 Install `uv` if needed:
