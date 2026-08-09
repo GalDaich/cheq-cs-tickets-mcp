@@ -1,0 +1,26 @@
+# Local secrets. Only the documented empty template is safe to commit.
+.env
+.env.*
+!.env.example
+
+# Rebuildable dataset, SQLite, and vector artifacts.
+data/
+
+# Python environments and generated caches.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local editor and operating-system files.
+.DS_Store
+.idea/
+.vscode/
+
+# Private implementation and onboarding notes; not part of the reviewer submission.
+implementation.md
+REPO_MAP.md
+
+# PDF render intermediates used during visual verification.
+tmp/
