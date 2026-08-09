@@ -31,8 +31,8 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 From a fresh clone:
 
 ```bash
-git clone https://github.com/GalDaich/cheq_home_assignment.git
-cd cheq_home_assignment
+git clone https://github.com/GalDaich/cheq-cs-tickets-mcp.git
+cd cheq-cs-tickets-mcp
 uv sync --locked
 ```
 
