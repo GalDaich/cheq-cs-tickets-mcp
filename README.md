@@ -1,5 +1,14 @@
 # CHEQ Ticket Intelligence MCP
 
+[![CI](https://github.com/GalDaich/cheq-cs-tickets-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/GalDaich/cheq-cs-tickets-mcp/actions/workflows/ci.yml)
+
+Run the CI checks locally:
+
+```bash
+uv sync --frozen
+uv run --frozen pytest
+```
+
 Local setup instructions for the customer-support ticket MCP server.
 
 ## Requirements
